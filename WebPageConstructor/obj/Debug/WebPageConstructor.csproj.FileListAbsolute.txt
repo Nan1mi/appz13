@@ -1,0 +1,7 @@
+C:\Users\malyt\source\repos\WebPageConstructor\WebPageConstructor\bin\Debug\WebPageConstructor.exe.config
+C:\Users\malyt\source\repos\WebPageConstructor\WebPageConstructor\bin\Debug\WebPageConstructor.exe
+C:\Users\malyt\source\repos\WebPageConstructor\WebPageConstructor\bin\Debug\WebPageConstructor.pdb
+C:\Users\malyt\source\repos\WebPageConstructor\WebPageConstructor\obj\Debug\WebPageConstructor.csproj.AssemblyReference.cache
+C:\Users\malyt\source\repos\WebPageConstructor\WebPageConstructor\obj\Debug\WebPageConstructor.csproj.CoreCompileInputs.cache
+C:\Users\malyt\source\repos\WebPageConstructor\WebPageConstructor\obj\Debug\WebPageConstructor.exe
+C:\Users\malyt\source\repos\WebPageConstructor\WebPageConstructor\obj\Debug\WebPageConstructor.pdb
